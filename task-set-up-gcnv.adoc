@@ -1,7 +1,7 @@
 ---
 sidebar: sidebar 
 permalink: task-set-up-gcnv.html 
-keywords: setup, set up, api, service account, requirements, permissions, google cloud netapp volumes, gcnv, bluexp. netapp console 
+keywords: setup, set up, api, service account, requirements, permissions, google cloud netapp volumes, gcnv, bluexp, netapp console 
 summary: O NetApp Console precisa de acesso à API do Google Cloud NetApp Volumes e das permissões corretas por meio de uma conta de serviço do Google Cloud. 
 ---
 = Configurar o Google Cloud NetApp Volumes
@@ -28,6 +28,7 @@ NOTE: Você pode usar o console do Google Cloud ou a CLI do gcloud para essas ta
 
 
 
+[[set-up-a-service-account]]
 == Configurar uma conta de serviço
 
 
@@ -76,6 +77,7 @@ NOTE: Para ambientes de teste, use  `credentials-sa@wf-staging-netapp.iam.gservi
 
 
 
+[[shared-vpc]]
 == VPC compartilhada
 
 Em cada projeto adicional do Google Cloud que utilizará a conta de serviço, faça o seguinte:
@@ -104,6 +106,7 @@ Para etapas detalhadas, consulte a documentação do Google Cloud:
 
 
 
+[[troubleshooting]]
 == Solução de problemas
 
 Caso ocorra um erro, a política *iam.disableCrossProjectServiceAccountUsage* poderá ser aplicada.  Para corrigir isso, faça o seguinte:

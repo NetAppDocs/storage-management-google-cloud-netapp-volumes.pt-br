@@ -4,6 +4,7 @@
 
 
 
+[[support-for-google-cloud-netapp-volumes-in-bluexp]]
 === Suporte para Google Cloud NetApp Volumes no BlueXP
 
 Agora você pode gerenciar o Google Cloud NetApp Volumes diretamente do BlueXP:

@@ -20,6 +20,7 @@ Você pode visualizar seus volumes existentes e quaisquer ações realizadas nel
 
 
 
+[[view-a-volume]]
 == Ver um volume
 
 Visualize os detalhes dos seus volumes, como nome, contagem, região, capacidade, capacidade utilizada e pool de armazenamento.
@@ -32,6 +33,7 @@ Visualize os detalhes dos seus volumes, como nome, contagem, região, capacidade
 
 
 
+[[view-the-audit-log]]
 == Ver o log de auditoria
 
 Você pode visualizar todas as ações executadas nos volumes na linha do tempo.

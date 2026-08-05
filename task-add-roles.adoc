@@ -18,6 +18,7 @@ Você precisa atribuir as funções corretas aos membros no NetApp Console para 
 
 
 
+[[assign-roles-to-the-service-account-member]]
 == Atribua funções ao membro da conta de serviço.
 
 . Faça login no https://docs.netapp.com/us-en/console-setup-admin/task-logging-in.html["NetApp Console"^] .

@@ -25,6 +25,7 @@ image:role_gcnv.png["Uma captura de tela da função Google Cloud NetApp Volumes
 
 
 
+[[features]]
 == Características
 
 * Executa aplicativos corporativos com mais rapidez e eficiência.
@@ -35,6 +36,7 @@ image:role_gcnv.png["Uma captura de tela da função Google Cloud NetApp Volumes
 
 
 
+[[cost]]
 == Custo
 
 Os volumes criados pelo Google Cloud NetApp Volumes são cobrados na sua assinatura do serviço, não pelo NetApp Console.
@@ -43,12 +45,14 @@ Não há custos para descobrir uma região ou volume do Google Cloud NetApp Volu
 
 
 
+[[supported-regions]]
 == Regiões suportadas
 
 https://cloud.google.com/netapp/volumes/docs/discover/service-levels#supported_regions["Ver regiões compatíveis com o Google Cloud NetApp Volumes"^]
 
 
 
+[[getting-help]]
 == Obtendo ajuda
 
 Para obter suporte técnico, registre uma solicitação no portal do Google Cloud.  Escolha sua assinatura do Google Cloud e o serviço * Google Cloud NetApp Volumes* em *Armazenamento*.  Preencha as informações necessárias.
@@ -59,6 +63,7 @@ Para problemas técnicos associados aos seus volumes de nuvem, você pode criar 
 
 
 
+[[related-links]]
 == Links relacionados
 
 * https://cloud.google.com/netapp/volumes/docs/discover/overview["Documentação do Google Cloud NetApp Volumes"^]
