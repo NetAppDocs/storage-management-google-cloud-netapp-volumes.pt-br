@@ -66,10 +66,6 @@ Alternativamente, você pode conceder acesso de representação usando a gcloud 
 ----
 gcloud iam service-accounts add-iam-policy-binding <YOUR_SA_EMAIL> --member="serviceAccount:credentials-sa@wf-production-netapp.iam.gserviceaccount.com" --role="roles/iam.serviceAccountTokenCreator" --project=<YOUR_PROJECT_ID>
 ----
-+
-
-NOTE: Para ambientes de teste, use  `credentials-sa@wf-staging-netapp.iam.gserviceaccount.com` em vez da conta de serviço de produção. Substitua o valor do parâmetro  `--member` no comando acima por  `serviceAccount:credentials-sa@wf-staging-netapp.iam.gserviceaccount.com`.
-
 .. Clique em *CONCLUÍDO* na parte inferior da página e continue para a próxima etapa.
 
 
