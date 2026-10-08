@@ -2,9 +2,9 @@
 sidebar: sidebar 
 permalink: task-quick-start.html 
 keywords: set up google cloud netapp volumes, quick start,system 
-summary: Comece a usar o Google Cloud NetApp Volumes configurando o Google Cloud e criando um sistema. 
+summary: Comece a usar o Google Cloud NetApp Volumes atribuindo funções do NetApp Console, adicionando credenciais e descobrindo um sistema. 
 ---
-= Fluxo de trabalho de introdução
+= Guia rápido para Google Cloud NetApp Volumes
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 
@@ -14,16 +14,16 @@ summary: Comece a usar o Google Cloud NetApp Volumes configurando o Google Cloud
 
 
 [role="lead"]
-Comece a usar o Google Cloud NetApp Volumes configurando o Google Cloud e, em seguida, criando um sistema.
+Comece a usar o Google Cloud NetApp Volumes atribuindo sua função no NetApp Console, adicionando credenciais e descobrindo um sistema.
 
-.image:https://raw.githubusercontent.com/NetAppDocs/common/main/media/number-1.png["Um"] link:task-set-up-gcnv.html["Configurar o Google Cloud NetApp Volumes"]
-[role="quick-margin-para"]
-No Google, crie uma conta de serviço.
-
-.image:https://raw.githubusercontent.com/NetAppDocs/common/main/media/number-2.png["Dois"] link:task-add-roles.html["Atribuir funções"]
+.image:https://raw.githubusercontent.com/NetAppDocs/common/main/media/number-1.png["Um"] link:task-add-roles.html["Atribuir funções"]
 [role="quick-margin-para"]
 Na NetApp Console, atribua as funções corretas aos membros.
 
+.image:https://raw.githubusercontent.com/NetAppDocs/common/main/media/number-2.png["Dois"] link:https://docs.netapp.com/us-en/data-services-workloads/gcnv/add-credentials.html["Adicionar credenciais"]
+[role="quick-margin-para"]
+No NetApp Console, adicione as credenciais do Google Cloud NetApp Volumes.
+
 .image:https://raw.githubusercontent.com/NetAppDocs/common/main/media/number-3.png["Três"] link:task-create-system.html["Adicionar um sistema"]
 [role="quick-margin-para"]
-No NetApp Console, clique em *Adicionar sistema*, depois em *Google Cloud Platform*, depois em * Google Cloud NetApp Volumes* e depois em *Descobrir*.  Forneça detalhes sobre a conta de serviço e o projeto do Google Cloud.
+No NetApp Console, descubra um sistema usando as credenciais, o projeto do Google Cloud e a região compatível.

@@ -22,10 +22,10 @@ Os volumes de nuvem para esta assinatura são exibidos no sistema.
 NOTE: Se você tiver assinaturas e volumes em vários projetos do Google Cloud, precisará executar esta tarefa para cada projeto.
 
 .Antes de começar
-Você deve ter as seguintes informações disponíveis ao adicionar uma assinatura para cada projeto:
+Antes de adicionar um sistema para cada projeto, certifique-se de que:
 
-* Endereço de e-mail da conta de serviço do Google
-* Nome do projeto
+* A conta de serviço do Google Cloud está configurada e suas credenciais estão disponíveis no NetApp Console. Para obter detalhes, consulte link:task-set-up-gcnv.html["Configurar o Google Cloud NetApp Volumes"].
+* Você tem a função de administrador ou visualizador do Google Cloud NetApp Volumes no NetApp Console. Para obter detalhes, consulte link:task-add-roles.html["Atribua funções aos Google Cloud NetApp Volumes."].
 
 
 .Passos
@@ -35,10 +35,11 @@ Você deve ter as seguintes informações disponíveis ao adicionar uma assinatu
 . Forneça informações sobre sua assinatura do NetApp Volumes:
 +
 .. Digite o nome do sistema que você deseja usar.
-.. Cole o endereço de e-mail da conta de serviço do Google associada. Para mais detalhes, vejalink:task-set-up-gcnv.html["Configurar uma conta de serviço"] .
-.. Selecione *Aplicar credenciais* para recuperar o nome e a região do projeto.
-.. Em *Nome do projeto*, selecione o nome do seu projeto do Google Cloud.
-.. Em *Região*, selecione a região onde deseja criar o sistema. A região deve ser uma das regiões suportadas pelo Google Cloud NetApp Volumes.
+.. Em *Credenciais*, selecione as credenciais do Google Cloud NetApp Volumes que você deseja usar.
++
+Se nenhuma credencial estiver listada, adicione as credenciais do Google Cloud NetApp Volumes antes de continuar. A seleção de projeto e região não estará disponível até que as credenciais estejam disponíveis.
+
+.. Em *Região*, selecione uma região compatível para o Google Cloud NetApp Volumes.
 .. Selecione *Descobrir*.
 
 

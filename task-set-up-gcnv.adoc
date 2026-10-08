@@ -1,7 +1,7 @@
 ---
 sidebar: sidebar 
 permalink: task-set-up-gcnv.html 
-keywords: setup, set up, api, service account, requirements, permissions, google cloud netapp volumes, gcnv, bluexp, netapp console 
+keywords: setup, set up, api, service account, requirements, permissions, google cloud netapp volumes, gcnv, netapp console 
 summary: O NetApp Console precisa de acesso à API do Google Cloud NetApp Volumes e das permissões corretas por meio de uma conta de serviço do Google Cloud. 
 ---
 = Configurar o Google Cloud NetApp Volumes
@@ -44,7 +44,7 @@ NOTE: As alterações nas permissões do projeto do Google Cloud podem levar alg
 O Google Cloud Console gera um ID de conta de serviço com base nesse nome.  Edite o ID se necessário - você não poderá alterá-lo posteriormente.
 
 .. Clique em *Criar e continuar*.
-.. Na lista de funções, selecione a função *Google Cloud NetApp Volumes Admin* ou *Google Cloud NetApp Volumes Viewer*.
+.. Na lista de funções, selecione a função *Google Cloud NetApp Volumes admin* ou *Google Cloud NetApp Volumes viewer*.
 .. Selecione *Continuar*.
 +
 Alternativamente, você pode atribuir a função usando a CLI do gcloud:

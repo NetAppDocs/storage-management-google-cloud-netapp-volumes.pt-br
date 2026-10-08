@@ -17,7 +17,7 @@ indexpage:
     links:
     - title: Saiba mais sobre o Google Cloud NetApp Volumes
       url: concept-gcnv.html
-    - title: Início rápido
+    - title: Guia rápido para Google Cloud NetApp Volumes
       url: task-quick-start.html
   - title: Usar Google Cloud NetApp Volumes
     links:

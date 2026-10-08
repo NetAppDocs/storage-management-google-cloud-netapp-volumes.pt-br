@@ -18,11 +18,11 @@ Você precisa atribuir as funções corretas aos membros no NetApp Console para 
 
 
 
-[[assign-roles-to-the-service-account-member]]
-== Atribua funções ao membro da conta de serviço.
+[[assign-roles-to-netapp-console-users]]
+== Atribua funções aos usuários do NetApp Console
 
 . Faça login no https://docs.netapp.com/us-en/console-setup-admin/task-logging-in.html["NetApp Console"^] .
-. Selecione *Administração* e depois *Identidade e acesso*.
+. Selecione *Administração*, *Identidade e acesso* e, em seguida, *Membros*.
 . Selecione o menu de açõesimage:screenshot_gallery_options.gif["Um ícone com três pontos."] Ao lado do membro ao qual você deseja atribuir uma função, selecione *Adicionar uma função*.
 . Para adicionar uma função, conclua as etapas na caixa de diálogo:
 +

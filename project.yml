@@ -22,7 +22,7 @@ sidebar:
     entries:
     - title: Saiba mais sobre o Google Cloud NetApp Volumes
       url: "/concept-gcnv.html"
-    - title: Fluxo de trabalho de introdução
+    - title: Guia rápido para Google Cloud NetApp Volumes
       url: "/task-quick-start.html"
     - title: Configurar o Google Cloud NetApp Volumes
       url: "/task-set-up-gcnv.html"
